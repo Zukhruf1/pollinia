@@ -54,7 +54,7 @@ Paired DeLong tests on pooled out-of-fold predictions:
 |---|---|---|---|---|
 | Random forest vs Elastic-net LR | 0.856 | 0.836 | 9.72 | 2.6e-22 |
 | Random forest vs SVM (RBF) | 0.856 | 0.818 | 14.85 | 6.6e-50 |
-| Random forest vs Baseline: 3-path count | 0.856 | 0.626 | 42.03 | 0.0e+00 |
+| Random forest vs Baseline: 3-path count | 0.856 | 0.626 | 42.03 | < 1e-300 |
 
 ![Benchmark](outputs/figures/fig2_benchmark.png)
 ![ROC and PR curves](outputs/figures/fig3_roc_pr.png)
