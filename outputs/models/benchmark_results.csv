@@ -1,4 +1,0 @@
-"Model","Accuracy","Precision","Recall","F1","AUC"
-"Random Forest",0.711,0.677,0.257,0.372,0.726
-"Logistic Reg",0.672,0.944,0.016,0.032,0.576
-"SVM",0.683,0.732,0.079,0.142,0.656

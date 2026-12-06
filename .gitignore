@@ -1,0 +1,8 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+logs/
+shiny_app/rsconnect/
+rsconnect/
+*.log
